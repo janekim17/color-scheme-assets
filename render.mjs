@@ -1,13 +1,14 @@
-import {practicalGuide} from './practical-guide.mjs?v=20261130-daily';
+import {practicalGuide} from './practical-guide.mjs?v=20261130-pagination';
 import {pickerInvitation} from './picker-invitation.mjs';
 import {seasonalGuide} from './seasonal-guides.mjs';
 import {winterGuide} from './winter-guide.mjs';
-import {guideHub} from './color-basics.mjs';
-import {posts,info} from './content.mjs?v=20261130-daily';
+import {guideHub} from './color-basics.mjs?v=20261130-pagination';
+import {pagination} from './pagination.mjs';
+import {posts,info} from './content.mjs?v=20261130-pagination';
 import {roseGuide} from './rose-guide.mjs';
 export const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function card(p){const meta=p.labels.filter(x=>['Spring','Summer','Autumn','Winter','Vivid','Pastel','Neutral','Vintage'].includes(x)).slice(0,2).join(' · ');return `<a class="card" href="${p.slug}.html"><img src="studio-${esc(p.image)}" alt="${esc(p.title)} — photograph and five-color palette" width="430" height="430" loading="lazy"><span class="card-meta">${esc(meta)}</span><h2>${esc(p.title)}</h2></a>`}
-export function pagination(page,total){if(total<=1)return '';let nums=Array.from({length:total},(_,i)=>i+1);if(total>7){nums=[1,2,3,'…',total-2,total-1,total];if(page>3&&page<total-2)nums.splice(4,0,page,'…')}return `<nav class="pagination" aria-label="Pagination"><button class="page-step" data-page="${page-1}" ${page===1?'disabled':''}><img src="studio-css-previous.svg" alt="">Previous</button><div class="pages">${nums.map(n=>typeof n==='number'?`<button data-page="${n}" ${n===page?'aria-current="page"':''} aria-label="Page ${n}">${n}</button>`:'<span>…</span>').join('')}</div><button class="page-step next" data-page="${page+1}" ${page===total?'disabled':''}>Next<img src="studio-css-next.svg" alt=""></button></nav>`}
+export {pagination} from './pagination.mjs';
 export function listing(items=posts,page=1){let total=Math.max(1,Math.ceil(items.length/6));const heading=`<div class="collection-heading"><p class="eyebrow">The palette collection</p><h1>Find your next color palette.</h1><p>Photo-inspired colors, with practical ideas for putting them to use.</p></div>`;return heading+pickerInvitation('home')+(items.length?`<div class="cards">${items.slice((page-1)*6,page*6).map(card).join('')}</div>${pagination(page,total)}`:'<div class="empty"><h2>No palettes found</h2><p>Try another color, season, or search term.</p><button data-clear>Show all palettes</button></div>')}
 export function values(hex){const rgb=hex.match(/../g).map(x=>parseInt(x,16));const k=1-Math.max(...rgb)/255;const cmyk=k===1?[0,0,0,100]:[...rgb.map(v=>Math.round((1-v/255-k)/(1-k)*100)),Math.round(k*100)];return{rgb:rgb.join(' '),cmyk:cmyk.join(' ')}}
 export function colorRow([name,hex]){let v=values(hex);return `<div class="color-row"><span class="swatch" style="background:#${hex}" aria-hidden="true"></span><div><p class="color-name">${esc(name)}</p><button class="copy" data-hex="#${hex}" aria-label="Copy ${esc(name)} hex #${hex}"><img src="studio-css-copy.svg" alt=""><span>Copy Hex</span></button></div><dl class="color-values"><dt>Hex</dt><dd>${hex}</dd><dt>RGB</dt><dd>${v.rgb}</dd><dt title="Approximate conversion; not a print profile">CMYK</dt><dd>${v.cmyk}</dd></dl></div>`}

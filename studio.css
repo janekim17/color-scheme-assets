@@ -33,3 +33,10 @@ footer{border-top:1px solid var(--line)}.footer-inner{width:var(--width);max-wid
 
 /* Keep opening the menu from focusing a small input and zooming iOS Safari. */
 @media(max-width:1099px){.panel .search input{font-size:16px}.panel{box-sizing:border-box}.panel-header{gap:16px}.panel .close{flex:0 0 44px;min-height:44px}.panel-search{min-width:0;max-width:calc(100% - 60px)}.panel-body{padding-bottom:calc(36px + env(safe-area-inset-bottom,0px))}}
+
+/* Share the existing pager sizing with crawlable Color 101 page links. */
+.pages a{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border:1px solid var(--line);border-radius:4px;font-size:12px}
+.pages a[aria-current]{color:#fff;background:var(--accent);border-color:var(--accent)}
+.page-step[aria-disabled]{color:#b5b8b1;cursor:default}
+.learn-hub>.pagination{margin-top:30px}.learn-hub>.pagination+.picker-invitation{margin-top:30px}
+@media(max-width:599px){.pages a{width:28px;height:28px;font-size:12px}}

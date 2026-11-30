@@ -1,5 +1,5 @@
-import {posts,seasons,tones,colors,info} from './content.mjs?v=20261130-daily';
-import {listing,esc,matches,card} from './render.mjs?v=20261130-daily';
+import {posts,seasons,tones,colors,info} from './content.mjs?v=20261130-pagination';
+import {listing,esc,matches,card} from './render.mjs?v=20261130-pagination';
 const main=document.querySelector('main'), panel=document.querySelector('.panel'), toggle=document.querySelector('.menu-toggle');
 const params=new URLSearchParams(location.search);
 let filter=params.get('filter')||'', query=params.get('q')||'', page=Number(params.get('page'))||1;
@@ -17,6 +17,7 @@ function syncFilters(){document.querySelectorAll('[data-filter]').forEach(b=>{co
 function updateURL(){const p=new URLSearchParams();if(filter)p.set('filter',filter);if(query)p.set('q',query);if(page>1)p.set('page',page);history.replaceState(null,'',location.pathname+(p.size?'?'+p:''))}
 function render(){const terms=query.toLowerCase().split(/\s+/).filter(Boolean);const items=posts.filter(p=>(!filter||p.labels.includes(filter))&&terms.every(t=>`${p.title} ${p.labels.join(' ')} ${p.sections.flat().join(' ')}`.toLowerCase().includes(t)));page=Math.min(Math.max(1,page),Math.max(1,Math.ceil(items.length/6)));main.innerHTML=(filter||query?`<div class="filter-status"><span>${items.length} palette${items.length===1?'':'s'}${filter?' · '+esc(filter):''}${query?' · “'+esc(query)+'”':''}</span><button data-clear>Clear filters</button></div>`:'')+listing(items,page);syncFilters();updateURL()}
 if(isHome)render();else syncFilters();
+if(/^color-101-page-\d+$/.test(slug))document.querySelectorAll('a[href="color-101.html"]').forEach(a=>a.classList.add('active'));
 if(info[slug])document.querySelectorAll(`a[href="${slug}.html"]`).forEach(a=>a.classList.add('active'));
 // Randomize equal-priority matches; retain the single-label fallback priority.
 if(currentPost&&document.querySelector('#recommendations')){let others=posts.filter(p=>p.slug!==currentPost.slug).map(p=>({p,n:p.labels.filter(x=>currentPost.labels.includes(x)).length,r:Math.random()}));let recommended=others.filter(p=>p.n>=2).sort((a,b)=>a.r-b.r);recommended.push(...others.filter(p=>p.n===1));document.querySelector('#recommendations').innerHTML=recommended.slice(0,4).map(x=>card(x.p)).join('')}

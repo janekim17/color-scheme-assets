@@ -1,9 +1,20 @@
-import {seasonalLessonCards} from './seasonal-lessons.mjs';
-import {balanceCard} from './color-balance.mjs';
+import {seasonalLessons,seasonalLessonCards} from './seasonal-lessons.mjs';
+import {linkedPagination} from './pagination.mjs';
+import {balanceSlug,balanceTitle} from './color-balance.mjs';
 export const guideSlug='hex-rgb-cmyk-guide';
 export const guideTitle='HEX vs RGB vs CMYK: differences and when to use each';
 export const guideDescription='Learn the differences between HEX, RGB, and CMYK, when to use each for screen or print, and how HEX converts to RGB with an interactive color tool.';
-export function guideHub(){return `<div class="learn-hub"><p class="eyebrow">Color 101 · Explore colour</p><h1>Get to know colour.</h1><p class="learn-deck">Explore colour fundamentals, colour models, perception, digital and print workflows, and practical uses. Learn about colour on its own or through examples.</p><a class="lesson-card" href="${guideSlug}.html"><img class="lesson-photo" src="studio-color-101-color-formats.svg" width="1200" height="1200" alt="" loading="lazy"><div><p class="eyebrow">01 / Color fundamentals</p><h2>${guideTitle}</h2><p>One color, different ways to describe it. Learn which values belong in your digital and print workflow.</p><span class="lesson-link">Read the guide →</span></div></a>${balanceCard()}${seasonalLessonCards()}</div>`}
+export const guideLessons=[
+  {slug:guideSlug,title:guideTitle,image:'color-101-color-formats.svg',category:'01 / Color fundamentals',description:'One color, different ways to describe it. Learn which values belong in your digital and print workflow.'},
+  {slug:balanceSlug,title:balanceTitle,image:'color-101-palette-balance.svg',category:'02 / Color in practice',description:'Five equal swatches do not need five equal jobs. Turn a palette into a composition with a clear focal point.'},
+  ...seasonalLessons
+].toSorted((a,b)=>Number.parseInt(b.category,10)-Number.parseInt(a.category,10));
+export const guidePageCount=Math.ceil(guideLessons.length/6);
+export const guidePageUrl=page=>page===1?'color-101.html':'color-101-page-'+page+'.html';
+export function guideHub(page=1){
+  const current=Math.min(guidePageCount,Math.max(1,Math.trunc(page)||1));
+  return '<div class="learn-hub"><p class="eyebrow">Color 101 · Explore colour</p><h1>Get to know colour.</h1><p class="learn-deck">Explore colour fundamentals, colour models, perception, digital and print workflows, and practical uses. Learn about colour on its own or through examples.</p>'+seasonalLessonCards(guideLessons.slice((current-1)*6,current*6))+linkedPagination(current,guidePageCount,guidePageUrl)+'</div>';
+}
 export function guideArticle(){return `<article class="learn-article"><a class="post-back" href="color-101.html">← All Color 101 guides</a><header class="learn-heading"><p class="eyebrow">Color 101 / Color fundamentals</p><h1>${guideTitle}</h1><p class="learn-deck">You have found a color you love. Now which number should you copy? Start with where the design will be seen.</p><p class="learn-byline">By Color Scheme Studio · October 17, 2026 · 7 min read</p></header>
 <div class="learn-key"><strong>The quick answer</strong><p>For websites, use HEX or RGB. For social images and other screen graphics, work in RGB and export for sRGB. For a printed piece, ask the printer for the required color profile and file settings before converting.</p></div>
 <nav class="learn-toc" aria-label="In this guide"><strong>In this guide</strong><a href="#formats">Compare the formats</a><a href="#same-color">Read a real color</a><a href="#try-color">Try your own HEX</a><a href="#workflow">Choose your workflow</a><a href="#questions">Common questions</a></nav>
