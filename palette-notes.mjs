@@ -11,8 +11,8 @@ export const paletteNotes = {
     ]
   ],
   "vintage-neutral-color-palette": [
-    "Soft neutrals with a burnished edge",
-    "Pale Cool Gray, Quiet Sage and Warm Taupe share a subdued quality, but each leans toward a different temperature. Burnished Rust introduces an earthy red, while Soft Charcoal gives the neutral colours a firm edge. The previews keep the pale gray around the sage and taupe shapes, with rust in the small action and line details rather than across the whole surface.",
+    "A quiet range with visible steps",
+    "The appeal of this neutral palette lies in small shifts of warmth and depth. A group like this can feel calm even when every colour appears, but adjacent middle values may have a subtle boundary. The compact editorial grid below uses deliberate spacing to separate its quieter blocks. The darkest palette shade carries the heading on the lightest field, while the other three colours make the lower grid. Keeping the lettering in that stronger pairing leaves room to enjoy the smaller differences across the neutral range.",
     [
       3,
       1,
@@ -22,8 +22,8 @@ export const paletteNotes = {
     ]
   ],
   "winter-frosted-color-palette": [
-    "Blue depth with a blush undertone",
-    "Quiet Blush gives these frosted colours a warmer foundation than plain white. Deep Blue and Muted Denim bring depth, while Hushed Lavender adds a soft violet note and Cool Charcoal provides a darker finish. In the previews, blush surrounds the blue shapes and lavender circle, so the cooler colours remain distinct without losing the palette’s gentle character.",
+    "Light surfaces, a deliberate dark edge",
+    "The lighter colours in this palette make a gentle field, with a darker end that gives the group definition. The small card below keeps its wording in the lightest and darkest available palette colours. Three remaining colours form a layered margin beside it. That arrangement lets closely valued colours remain visible as shapes without relying on them to separate letters from their background. The frame is part of the composition, so the dark shade contributes both readable type and a visible outer boundary.",
     [
       1,
       2,
@@ -55,8 +55,8 @@ export const paletteNotes = {
     ]
   ],
   "winter-blue-color-palette": [
-    "Deep blues with a quiet warm finish",
-    "Deep Teal and Quiet Navy form a dark blue-green range, opening into the lighter Hushed Blue. Pale Lilac offers a faint violet tint instead of a white highlight, while Soft Terracotta is the warm exception. The previews bring lilac into the larger surfaces, with navy, light blue and terracotta shapes above it; deep teal stays in the smaller action details.",
+    "Cool blues with a warm counterpoint",
+    "This palette combines cool blue values with warmer, quieter accents. The five swatches offer different levels of lightness, which gives the combination room for both an open surface and a dark field. The two small studies below reverse the light and dark ends while keeping the middle colours in separate strips. Compare the outer edge first, then the narrow bars. Changing the broad field changes how strongly those middle colours appear even though their values stay the same.",
     [
       1,
       2,
@@ -66,8 +66,8 @@ export const paletteNotes = {
     ]
   ],
   "autumn-amber-color-palette": [
-    "Golden warmth, distinct dark undertones",
-    "Radiant Gold brings a clear yellow brightness, while Warm Copper adds a deeper orange warmth. Velvet Black, Deep Plum and Dark Umber give the palette three different dark undertones: near-black, violet and brown. Those differences can disappear when the dark colours overlap. Against the broad gold area in the preview, their silhouettes become clearer, giving the palette a brighter, more graphic character.",
+    "Amber beside cooler, deeper notes",
+    "Warm amber gives this group its most inviting light area, while the darker shades bring a cooler counterweight. The small reading card places the darkest available palette colour on the lightest field, keeping the middle colours as clear, separate tabs. That division preserves the warmer character without asking a mid-value accent to carry small lettering. Compare the three tab edges with the title above them. They can sit close in brightness and still work as graphic details when the wording has a more distinct light-dark pairing.",
     [
       0,
       3,
@@ -265,7 +265,84 @@ export const paletteNotes = {
   ],
   "autumn-rust-color-palette": [
     "A rust accent among warm neutrals",
-    "Pale Stone, Warm Putty and Muted Taupe form a gradual step from light to middle values. Their subdued warmth makes Deep Rust feel more concentrated. Dark Umber adds a second dark option with much less orange. In the previews, umber anchors the title while rust marks the action. Taupe and putty sit alongside one another as supporting shapes. Their close values are useful for gentle layering, while the rust and stone pairing leaves a more visible boundary.",
+    "Pale Stone, Warm Putty and Muted Taupe form a gradual move through warm neutrals. Deep Rust adds a much more concentrated orange-brown, and Dark Umber finishes the palette with a low-key dark. The small packaging label below keeps the three neutrals in separate broad bands. Rust forms a clear vertical mark, while umber holds the wording on stone. The design lets the closely related neutrals contribute texture through their different areas. Rust remains easy to locate because it is more intense than its neighbours.",
+    [
+      4,
+      2,
+      0,
+      3,
+      1
+    ]
+  ],
+  "summer-dynamic-color-palette": [
+    "A clear blue with a concentrated red",
+    "Clear Blue and Bold Red give this palette its strongest temperature contrast. Warm Copper is quieter than the red, while Quiet Gray reduces the jump between the brighter fields and Deep Espresso. The result has both a vivid edge and a grounded middle. In the small editorial cover below, blue holds the open space, red forms a narrow vertical signal, and copper sits beside gray in the lower panel. Espresso carries the lettering. Keeping the red compact lets it remain noticeable without turning the whole composition into a red field.",
+    [
+      4,
+      1,
+      0,
+      2,
+      3
+    ]
+  ],
+  "summer-radiant-color-palette": [
+    "Two bright families, one deep anchor",
+    "Radiant Yellow and the two blues keep this palette clear and energetic. Warm Gold is a darker companion to the yellow, while Deep Navy makes the largest step in lightness. The compact timetable uses navy as the broad field, giving the yellow date and cyan rule a crisp edge. Clear Blue and Warm Gold remain visible as separate decorative bars. This darker arrangement preserves the brightness of all four lighter colours. A bright yellow background would create a different balance, so the example keeps the focus on light marks against navy.",
+    [
+      4,
+      3,
+      0,
+      1,
+      2
+    ]
+  ],
+  "winter-electric-color-palette": [
+    "Violet and green against soft black",
+    "Electric Violet and Fresh Green create a lively hue contrast, while Deep Mauve gives the purple family a quieter step. Pale Blush and Soft Black establish a much wider lightness range. The small cover below uses overlapping colour shapes as the main event. Their edges remain separate, with mauve held in a smaller bar so it does not disappear into violet. Pale Blush carries the title on black. The vivid shapes are decorative, which lets their colour contrast do the work without asking them to hold small text.",
+    [
+      4,
+      2,
+      0,
+      3,
+      1
+    ]
+  ],
+  "vintage-serene-color-palette": [
+    "Muted rose beside a cool blue",
+    "Muted Rose and Quiet Blue have enough softness to sit together without a sharp change in intensity. Soft Silver lightens the group, while Deep Teal and Dark Evergreen supply two different darks. In the stationery example, rose fills the central card and evergreen keeps the wording distinct. Silver and blue appear as adjoining strips, and teal makes a fine rule. Rose and blue are close enough in value that their boundary stays gentle. The dark lettering gives the card its definition while that quiet relationship remains visible.",
+    [
+      4,
+      2,
+      0,
+      3,
+      1
+    ]
+  ],
+  "autumn-refined-color-palette": [
+    "A burgundy interruption in soft neutrals",
+    "Soft Ecru, Warm Gray and Muted Sage share a subdued quality. Deep Burgundy changes the hue direction and adds a concentrated red note, while Warm Black creates a firm endpoint. The small collection label groups the three quieter colours into neighbouring blocks and places burgundy in a narrow band. The burgundy band stays free of lettering, and black type sits on the ecru field. The sage is useful as a graphic surface here, where its closeness to warm gray can create a gentle transition without carrying fine detail.",
+    [
+      4,
+      2,
+      0,
+      3,
+      1
+    ]
+  ],
+  "summer-sunlit-color-palette": [
+    "Warm oranges with two levels of teal",
+    "Soft Apricot, Warm Orange and Muted Terracotta create a warm progression with two levels of intensity. Soft Teal and Deep Teal pull the scheme toward a cooler balance. In the compact invitation, apricot holds the wording and deep teal creates a clear frame. Orange is the broad curved shape, with terracotta and soft teal appearing in smaller adjacent details. The middle colours are kept away from fine text. That leaves their warm-cool relationship visible. Deep teal carries the large title on apricot, with dark ink added for the small label.",
+    [
+      4,
+      3,
+      0,
+      2,
+      1
+    ]
+  ],
+  "autumn-vibrant-color-palette": [
+    "Citron and violet with an olive endpoint",
+    "Bright Citron has a sharper yellow-green character than Muted Gold. The two violets offer a separate cool family, and Deep Olive gives the group a dark, slightly green finish. The compact exhibition ticket uses citron for its main face and olive for the lettering. Deep Violet holds a second panel, with Soft Violet and Muted Gold dividing its edge. Using both yellow steps next to both violet steps makes the differences within each family easy to see. Olive connects the brighter face to the darker panel.",
     [
       4,
       2,
@@ -275,3 +352,4 @@ export const paletteNotes = {
     ]
   ]
 };
+

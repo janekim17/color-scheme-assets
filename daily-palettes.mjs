@@ -1,5 +1,321 @@
 export const dailyPalettes = [
   {
+    "slug": "summer-dynamic-color-palette",
+    "title": "Summer dynamic color palette",
+    "image": "summer-dynamic-color-palette.png",
+    "imageWidth": 1200,
+    "imageHeight": 1200,
+    "labels": [
+      "Summer",
+      "Vivid",
+      "Blue",
+      "Red",
+      "Brown",
+      "Gray"
+    ],
+    "palette": [
+      [
+        "Clear Blue",
+        "8AC0EC"
+      ],
+      [
+        "Warm Copper",
+        "C3754F"
+      ],
+      [
+        "Bold Red",
+        "CB121A"
+      ],
+      [
+        "Quiet Gray",
+        "7D726C"
+      ],
+      [
+        "Deep Espresso",
+        "150E08"
+      ]
+    ],
+    "photoCredit": {
+      "name": "set.sj",
+      "profileUrl": "https://unsplash.com/@setsj",
+      "source": "Unsplash",
+      "photoUrl": "https://unsplash.com/photos/pz2MMmDWiKA"
+    },
+    "datePublished": "2026-11-30",
+    "published": true,
+    "sections": []
+  },
+  {
+    "slug": "summer-radiant-color-palette",
+    "title": "Summer radiant color palette",
+    "image": "summer-radiant-color-palette.png",
+    "imageWidth": 1200,
+    "imageHeight": 1200,
+    "labels": [
+      "Summer",
+      "Vivid",
+      "Yellow",
+      "Blue"
+    ],
+    "palette": [
+      [
+        "Radiant Yellow",
+        "FDE746"
+      ],
+      [
+        "Warm Gold",
+        "D7A72B"
+      ],
+      [
+        "Bright Cyan",
+        "4ECAFD"
+      ],
+      [
+        "Clear Blue",
+        "1EA5E5"
+      ],
+      [
+        "Deep Navy",
+        "002A57"
+      ]
+    ],
+    "photoCredit": {
+      "name": "Auguste A",
+      "profileUrl": "https://unsplash.com/@auguste_studio",
+      "source": "Unsplash",
+      "photoUrl": "https://unsplash.com/photos/mK6uBnXe3dA"
+    },
+    "datePublished": "2026-11-30",
+    "published": true,
+    "sections": []
+  },
+  {
+    "slug": "winter-electric-color-palette",
+    "title": "Winter electric color palette",
+    "image": "winter-electric-color-palette.png",
+    "imageWidth": 1200,
+    "imageHeight": 1200,
+    "labels": [
+      "Winter",
+      "Vivid",
+      "Purple",
+      "Green",
+      "Pink"
+    ],
+    "palette": [
+      [
+        "Pale Blush",
+        "EBD5EA"
+      ],
+      [
+        "Electric Violet",
+        "BF39CE"
+      ],
+      [
+        "Deep Mauve",
+        "913E84"
+      ],
+      [
+        "Fresh Green",
+        "55B84B"
+      ],
+      [
+        "Soft Black",
+        "171314"
+      ]
+    ],
+    "photoCredit": {
+      "name": "Michael Dziedzic",
+      "profileUrl": "https://unsplash.com/@lazycreekimages",
+      "source": "Unsplash",
+      "photoUrl": "https://unsplash.com/photos/XPDXhRy92Oc"
+    },
+    "datePublished": "2026-11-30",
+    "published": true,
+    "sections": []
+  },
+  {
+    "slug": "vintage-serene-color-palette",
+    "title": "Vintage serene color palette",
+    "image": "vintage-serene-color-palette.png",
+    "imageWidth": 1200,
+    "imageHeight": 1200,
+    "labels": [
+      "Vintage",
+      "Pastel",
+      "Pink",
+      "Blue",
+      "Green",
+      "Gray"
+    ],
+    "palette": [
+      [
+        "Soft Silver",
+        "CBCBD5"
+      ],
+      [
+        "Muted Rose",
+        "CBA9B9"
+      ],
+      [
+        "Quiet Blue",
+        "7AABB9"
+      ],
+      [
+        "Deep Teal",
+        "46676E"
+      ],
+      [
+        "Dark Evergreen",
+        "182A1E"
+      ]
+    ],
+    "photoCredit": {
+      "name": "Danica Tanjutco",
+      "profileUrl": "https://unsplash.com/@danidums",
+      "source": "Unsplash",
+      "photoUrl": "https://unsplash.com/photos/141wKJXzM1E"
+    },
+    "datePublished": "2026-11-30",
+    "published": true,
+    "sections": []
+  },
+  {
+    "slug": "autumn-refined-color-palette",
+    "title": "Autumn refined color palette",
+    "image": "autumn-refined-color-palette.png",
+    "imageWidth": 1200,
+    "imageHeight": 1200,
+    "labels": [
+      "Autumn",
+      "Neutral",
+      "Green",
+      "Red",
+      "Brown"
+    ],
+    "palette": [
+      [
+        "Soft Ecru",
+        "C7C1B1"
+      ],
+      [
+        "Warm Gray",
+        "9A927F"
+      ],
+      [
+        "Muted Sage",
+        "7F8674"
+      ],
+      [
+        "Deep Burgundy",
+        "A31A44"
+      ],
+      [
+        "Warm Black",
+        "14100D"
+      ]
+    ],
+    "photoCredit": {
+      "name": "Puru Raj",
+      "profileUrl": "https://unsplash.com/@puru_rj",
+      "source": "Unsplash",
+      "photoUrl": "https://unsplash.com/photos/qVXUN4cK088"
+    },
+    "datePublished": "2026-11-30",
+    "published": true,
+    "sections": []
+  },
+  {
+    "slug": "summer-sunlit-color-palette",
+    "title": "Summer sunlit color palette",
+    "image": "summer-sunlit-color-palette.png",
+    "imageWidth": 1200,
+    "imageHeight": 1200,
+    "labels": [
+      "Summer",
+      "Vivid",
+      "Orange",
+      "Blue",
+      "Brown"
+    ],
+    "palette": [
+      [
+        "Soft Apricot",
+        "EACAB3"
+      ],
+      [
+        "Warm Orange",
+        "DE7E42"
+      ],
+      [
+        "Muted Terracotta",
+        "BC6A44"
+      ],
+      [
+        "Soft Teal",
+        "5E9F9B"
+      ],
+      [
+        "Deep Teal",
+        "1A6875"
+      ]
+    ],
+    "photoCredit": {
+      "name": "Samuel Quek",
+      "profileUrl": "https://unsplash.com/@samuelqyx",
+      "source": "Unsplash",
+      "photoUrl": "https://unsplash.com/photos/JTKD5LTfBJI"
+    },
+    "datePublished": "2026-11-30",
+    "published": true,
+    "sections": []
+  },
+  {
+    "slug": "autumn-vibrant-color-palette",
+    "title": "Autumn vibrant color palette",
+    "image": "autumn-vibrant-color-palette.png",
+    "imageWidth": 1200,
+    "imageHeight": 1200,
+    "labels": [
+      "Autumn",
+      "Vivid",
+      "Yellow",
+      "Purple",
+      "Green"
+    ],
+    "palette": [
+      [
+        "Bright Citron",
+        "E3D200"
+      ],
+      [
+        "Muted Gold",
+        "C3A600"
+      ],
+      [
+        "Soft Violet",
+        "A27AAC"
+      ],
+      [
+        "Deep Violet",
+        "60457C"
+      ],
+      [
+        "Deep Olive",
+        "252D18"
+      ]
+    ],
+    "photoCredit": {
+      "name": "Sixteen Miles Out",
+      "profileUrl": "https://unsplash.com/@sixteenmilesout",
+      "source": "Unsplash",
+      "photoUrl": "https://unsplash.com/photos/R2eR80pNk4E"
+    },
+    "datePublished": "2026-11-30",
+    "published": true,
+    "sections": []
+  },
+  {
     "slug": "autumn-rust-color-palette",
     "title": "Autumn rust color palette",
     "image": "autumn-rust-color-palette.png",
@@ -42,7 +358,8 @@ export const dailyPalettes = [
     },
     "datePublished": "2026-11-12",
     "published": true,
-    "sections": []
+    "sections": [],
+    "dateModified": "2026-11-30"
   },
   {
     "slug": "spring-hushed-color-palette",
