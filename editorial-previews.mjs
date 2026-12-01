@@ -1,6 +1,6 @@
 import {foreground,luminance} from './color-roles.mjs';
 
-const supported = new Set(['summer-dynamic','summer-radiant','winter-electric','vintage-serene','autumn-refined','summer-sunlit','autumn-vibrant','autumn-rust','winter-blue','autumn-amber','vintage-neutral','winter-frosted'].map(s=>s+'-color-palette'));
+const supported = new Set(['winter-clear','summer-dynamic','summer-radiant','winter-electric','vintage-serene','autumn-refined','summer-sunlit','autumn-vibrant','autumn-rust','winter-blue','autumn-amber','vintage-neutral','winter-frosted'].map(s=>s+'-color-palette'));
 const block=(background,body,extra='')=>`<div class="edition-sample" style="background:${background};color:${foreground(background,['#18232a','#ffffff'])};${extra}">${body}</div>`;
 const band=(color,width)=>`<i style="background:${color};flex:${width||1}"></i>`;
 const caption=text=>`<figcaption>${text}</figcaption>`;
@@ -12,6 +12,10 @@ export function editorialPreview(post,notes) {
   const [a,b,c,d,e]=colors;
   let title,body;
   switch(post.slug) {
+    case 'winter-clear-color-palette':
+      title='Three blue steps on a pale card';
+      body=`<figure>${block(a,`<small>STUDIO NOTES</small><strong>Clear<br>thinking.</strong><div class="edition-bands edition-tall">${band(b,3)}${band(c,2)}${band(d,1)}</div>`,`color:${e};border-top:6px solid ${e}`)}${caption('Cobalt carries the title and top edge on ice. Sky, azure and royal blue form three bands, with the lighter band taking the most space.')}</figure>`;
+      break;
     case 'summer-dynamic-color-palette':
       title='A compact editorial cover';
       body=`<figure>${block(a,`<div class="edition-cover"><div style="background:${c}"></div><div><small>STUDIO JOURNAL</small><strong>Clear<br>direction.</strong><div class="edition-bands">${band(b,2)}${band(d,1)}</div></div></div>`,`color:${e}`)}${caption('Blue holds the open field. Red marks its edge. Copper and gray share the lower strip, with espresso for the title.')}</figure>`;

@@ -1,5 +1,48 @@
 export const dailyPalettes = [
   {
+    "slug": "winter-clear-color-palette",
+    "title": "Winter clear color palette",
+    "image": "winter-clear-color-palette.png",
+    "imageWidth": 1200,
+    "imageHeight": 1200,
+    "labels": [
+      "Winter",
+      "Vivid",
+      "Blue"
+    ],
+    "palette": [
+      [
+        "Pale Ice",
+        "C1F3FF"
+      ],
+      [
+        "Clear Sky",
+        "6ACFFF"
+      ],
+      [
+        "Bright Azure",
+        "0BACF4"
+      ],
+      [
+        "Royal Blue",
+        "0073E1"
+      ],
+      [
+        "Deep Cobalt",
+        "0036A5"
+      ]
+    ],
+    "photoCredit": {
+      "name": "Pawel Czerwinski",
+      "profileUrl": "https://unsplash.com/@pawel_czerwinski",
+      "source": "Unsplash",
+      "photoUrl": "https://unsplash.com/photos/IBizGGDk80Y"
+    },
+    "datePublished": "2026-12-01",
+    "published": true,
+    "sections": []
+  },
+  {
     "slug": "summer-dynamic-color-palette",
     "title": "Summer dynamic color palette",
     "image": "summer-dynamic-color-palette.png",

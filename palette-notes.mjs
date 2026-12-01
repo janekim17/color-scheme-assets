@@ -350,6 +350,9 @@ export const paletteNotes = {
       3,
       1
     ]
+  ],
+  "winter-clear-color-palette": [
+    "A clear blue range with a cobalt finish",
+    "Pale Ice and Clear Sky give this palette its lightest, most open notes. Bright Azure leans toward cyan, while Royal Blue moves into a more concentrated blue. Deep Cobalt adds the strongest depth. The small information card below keeps the wording in cobalt on ice, with the three middle blues arranged as separate bands. Those bands show the progression without needing five competing text colours. Changing their widths brings a little rhythm to a palette whose character comes mainly from lightness and the shift from cyan toward blue."
   ]
 };
-
