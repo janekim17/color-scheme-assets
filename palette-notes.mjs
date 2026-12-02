@@ -354,5 +354,9 @@ export const paletteNotes = {
   "winter-clear-color-palette": [
     "A clear blue range with a cobalt finish",
     "Pale Ice and Clear Sky give this palette its lightest, most open notes. Bright Azure leans toward cyan, while Royal Blue moves into a more concentrated blue. Deep Cobalt adds the strongest depth. The small information card below keeps the wording in cobalt on ice, with the three middle blues arranged as separate bands. Those bands show the progression without needing five competing text colours. Changing their widths brings a little rhythm to a palette whose character comes mainly from lightness and the shift from cyan toward blue."
+  ],
+  "vintage-poised-color-palette": [
+    "Soft pinks with an olive depth",
+    "Soft Blush and Muted Rose make a gentle warm pair, with Quiet Silver adding a cooler, less colourful surface. Warm Olive brings a yellow-green note, while Deep Olive supplies the strongest depth. The small label below lets that dark olive occupy the larger field. Blush carries the wording and forms the side panel, giving the pink more presence without enlarging the rose accent. Silver, rose and warm olive stay visible as three separate strips. Together they keep the combination quiet while the broad dark field gives it a more grounded weight."
   ]
 };

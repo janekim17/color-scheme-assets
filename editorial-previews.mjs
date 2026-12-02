@@ -1,6 +1,6 @@
 import {foreground,luminance} from './color-roles.mjs';
 
-const supported = new Set(['winter-clear','summer-dynamic','summer-radiant','winter-electric','vintage-serene','autumn-refined','summer-sunlit','autumn-vibrant','autumn-rust','winter-blue','autumn-amber','vintage-neutral','winter-frosted'].map(s=>s+'-color-palette'));
+const supported = new Set(['vintage-poised','winter-clear','summer-dynamic','summer-radiant','winter-electric','vintage-serene','autumn-refined','summer-sunlit','autumn-vibrant','autumn-rust','winter-blue','autumn-amber','vintage-neutral','winter-frosted'].map(s=>s+'-color-palette'));
 const block=(background,body,extra='')=>`<div class="edition-sample" style="background:${background};color:${foreground(background,['#18232a','#ffffff'])};${extra}">${body}</div>`;
 const band=(color,width)=>`<i style="background:${color};flex:${width||1}"></i>`;
 const caption=text=>`<figcaption>${text}</figcaption>`;
@@ -12,6 +12,10 @@ export function editorialPreview(post,notes) {
   const [a,b,c,d,e]=colors;
   let title,body;
   switch(post.slug) {
+    case 'vintage-poised-color-palette':
+      title='A dark olive label with a blush margin';
+      body=`<figure><div class="edition-ticket">${block(e,`<small>STUDIO COLLECTION</small><strong>Softly<br>grounded.</strong>`,`color:${b}`)}<div style="background:${b};padding:22px"><div class="edition-bands edition-tall">${band(a)}${band(c)}${band(d)}</div></div></div>${caption('Deep olive holds blush lettering. The blush side panel contains silver, muted rose and warm olive strips, so every colour remains visible.')}</figure>`;
+      break;
     case 'winter-clear-color-palette':
       title='Three blue steps on a pale card';
       body=`<figure>${block(a,`<small>STUDIO NOTES</small><strong>Clear<br>thinking.</strong><div class="edition-bands edition-tall">${band(b,3)}${band(c,2)}${band(d,1)}</div>`,`color:${e};border-top:6px solid ${e}`)}${caption('Cobalt carries the title and top edge on ice. Sky, azure and royal blue form three bands, with the lighter band taking the most space.')}</figure>`;

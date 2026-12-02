@@ -1,6 +1,6 @@
 import {editorialPreview} from './editorial-previews.mjs';
 import {tonalStudy} from './tonal-studies.mjs';
-import {paletteNotes} from './palette-notes.mjs?v=20261201-daily';
+import {paletteNotes} from './palette-notes.mjs?v=20261202-daily';
 import {roseClearBody} from './rose-tabs-preview.mjs';
 import {contrast} from './color-roles.mjs';
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

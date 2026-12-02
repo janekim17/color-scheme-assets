@@ -1,5 +1,50 @@
 export const dailyPalettes = [
   {
+    "slug": "vintage-poised-color-palette",
+    "title": "Vintage poised color palette",
+    "image": "vintage-poised-color-palette.png",
+    "imageWidth": 1200,
+    "imageHeight": 1200,
+    "labels": [
+      "Vintage",
+      "Pastel",
+      "Pink",
+      "Green",
+      "Gray"
+    ],
+    "palette": [
+      [
+        "Quiet Silver",
+        "BABEBD"
+      ],
+      [
+        "Soft Blush",
+        "F5C5C5"
+      ],
+      [
+        "Muted Rose",
+        "D28B89"
+      ],
+      [
+        "Warm Olive",
+        "807830"
+      ],
+      [
+        "Deep Olive",
+        "313E08"
+      ]
+    ],
+    "photoCredit": {
+      "name": "Elena Koycheva",
+      "profileUrl": "https://unsplash.com/@lenneek",
+      "source": "Unsplash",
+      "photoUrl": "https://unsplash.com/photos/KgeNk00e_P8"
+    },
+    "datePublished": "2026-12-02",
+    "published": true,
+    "sections": []
+  },
+  {
     "slug": "winter-clear-color-palette",
     "title": "Winter clear color palette",
     "image": "winter-clear-color-palette.png",
