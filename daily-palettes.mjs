@@ -1,5 +1,50 @@
 export const dailyPalettes = [
   {
+    "slug": "summer-audacious-color-palette",
+    "title": "Summer audacious color palette",
+    "image": "summer-audacious-color-palette.png",
+    "imageWidth": 1200,
+    "imageHeight": 1200,
+    "labels": [
+      "Summer",
+      "Vivid",
+      "Green",
+      "Purple",
+      "Gray"
+    ],
+    "palette": [
+      [
+        "Cool Mist",
+        "D2D2D4"
+      ],
+      [
+        "Electric Lime",
+        "94BB00"
+      ],
+      [
+        "Bold Chartreuse",
+        "6B9800"
+      ],
+      [
+        "Velvet Violet",
+        "4F3B7A"
+      ],
+      [
+        "Soft Charcoal",
+        "2D2A25"
+      ]
+    ],
+    "photoCredit": {
+      "name": "Mel Poole",
+      "profileUrl": "https://unsplash.com/@melpoole",
+      "source": "Unsplash",
+      "photoUrl": "https://unsplash.com/photos/temvW0CKzf4"
+    },
+    "datePublished": "2026-12-03",
+    "published": true,
+    "sections": []
+  },
+  {
     "slug": "vintage-poised-color-palette",
     "title": "Vintage poised color palette",
     "image": "vintage-poised-color-palette.png",
