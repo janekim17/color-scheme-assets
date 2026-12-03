@@ -1,6 +1,6 @@
 import {foreground,luminance} from './color-roles.mjs';
 
-const supported = new Set(['vintage-poised','winter-clear','summer-dynamic','summer-radiant','winter-electric','vintage-serene','autumn-refined','summer-sunlit','autumn-vibrant','autumn-rust','winter-blue','autumn-amber','vintage-neutral','winter-frosted'].map(s=>s+'-color-palette'));
+const supported = new Set(['summer-audacious','vintage-poised','winter-clear','summer-dynamic','summer-radiant','winter-electric','vintage-serene','autumn-refined','summer-sunlit','autumn-vibrant','autumn-rust','winter-blue','autumn-amber','vintage-neutral','winter-frosted'].map(s=>s+'-color-palette'));
 const block=(background,body,extra='')=>`<div class="edition-sample" style="background:${background};color:${foreground(background,['#18232a','#ffffff'])};${extra}">${body}</div>`;
 const band=(color,width)=>`<i style="background:${color};flex:${width||1}"></i>`;
 const caption=text=>`<figcaption>${text}</figcaption>`;
@@ -12,6 +12,10 @@ export function editorialPreview(post,notes) {
   const [a,b,c,d,e]=colors;
   let title,body;
   switch(post.slug) {
+    case 'summer-audacious-color-palette':
+      title='A lime cover with a violet spine';
+      body=`<figure>${block(b,`<div class="edition-cover"><div style="background:${d};border-right:4px solid ${a}"></div><div><small>STUDIO EDITION</small><strong>Make<br>an entrance.</strong><div style="height:34px;background:${c};border-bottom:4px solid ${a}"></div></div></div>`,`color:${e}`)}${caption('Charcoal words sit on lime. A mist divider separates the violet spine, and a chartreuse block closes the lower edge. All five colours keep their own visible area.')}</figure>`;
+      break;
     case 'vintage-poised-color-palette':
       title='A dark olive label with a blush margin';
       body=`<figure><div class="edition-ticket">${block(e,`<small>STUDIO COLLECTION</small><strong>Softly<br>grounded.</strong>`,`color:${b}`)}<div style="background:${b};padding:22px"><div class="edition-bands edition-tall">${band(a)}${band(c)}${band(d)}</div></div></div>${caption('Deep olive holds blush lettering. The blush side panel contains silver, muted rose and warm olive strips, so every colour remains visible.')}</figure>`;

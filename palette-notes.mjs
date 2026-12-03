@@ -358,5 +358,9 @@ export const paletteNotes = {
   "vintage-poised-color-palette": [
     "Soft pinks with an olive depth",
     "Soft Blush and Muted Rose make a gentle warm pair, with Quiet Silver adding a cooler, less colourful surface. Warm Olive brings a yellow-green note, while Deep Olive supplies the strongest depth. The small label below lets that dark olive occupy the larger field. Blush carries the wording and forms the side panel, giving the pink more presence without enlarging the rose accent. Silver, rose and warm olive stay visible as three separate strips. Together they keep the combination quiet while the broad dark field gives it a more grounded weight."
+  ],
+  "summer-audacious-color-palette": [
+    "An electric green with a violet counterweight",
+    "Electric Lime gives this palette its sharpest burst of colour. Bold Chartreuse sits nearby in hue but is darker, while Velvet Violet creates a cooler change of direction. Cool Mist and Soft Charcoal provide a light and dark pair without adding another vivid hue. In the compact cover below, charcoal lettering sits on a broad lime field. Violet takes a narrow side panel, mist forms a clean dividing line, and chartreuse makes a separate block at the lower edge. The two greens remain distinct because they occupy different areas; small words stay off their shared boundary."
   ]
 };
