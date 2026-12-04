@@ -362,5 +362,9 @@ export const paletteNotes = {
   "summer-audacious-color-palette": [
     "An electric green with a violet counterweight",
     "Electric Lime gives this palette its sharpest burst of colour. Bold Chartreuse sits nearby in hue but is darker, while Velvet Violet creates a cooler change of direction. Cool Mist and Soft Charcoal provide a light and dark pair without adding another vivid hue. In the compact cover below, charcoal lettering sits on a broad lime field. Violet takes a narrow side panel, mist forms a clean dividing line, and chartreuse makes a separate block at the lower edge. The two greens remain distinct because they occupy different areas; small words stay off their shared boundary."
+  ],
+  "autumn-composed-color-palette": [
+    "A quiet neutral range with a copper inflection",
+    "Soft Ivory gives this group a clean light end, while Warm Linen and Quiet Taupe form two gently stepped middle tones. Muted Copper adds a warmer orange note without turning the combination vivid. Deep Umber is the only truly dark colour, so it gives the quieter tones a clear reading edge. The small note below keeps copper around the perimeter and linen along the top. Ivory carries umber lettering; taupe forms a broad lower panel. The middle colours stay visible as surfaces rather than small text, preserving the soft character without making the words difficult to read."
   ]
 };

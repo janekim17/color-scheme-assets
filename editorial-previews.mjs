@@ -1,6 +1,6 @@
 import {foreground,luminance} from './color-roles.mjs';
 
-const supported = new Set(['summer-audacious','vintage-poised','winter-clear','summer-dynamic','summer-radiant','winter-electric','vintage-serene','autumn-refined','summer-sunlit','autumn-vibrant','autumn-rust','winter-blue','autumn-amber','vintage-neutral','winter-frosted'].map(s=>s+'-color-palette'));
+const supported = new Set(['autumn-composed','summer-audacious','vintage-poised','winter-clear','summer-dynamic','summer-radiant','winter-electric','vintage-serene','autumn-refined','summer-sunlit','autumn-vibrant','autumn-rust','winter-blue','autumn-amber','vintage-neutral','winter-frosted'].map(s=>s+'-color-palette'));
 const block=(background,body,extra='')=>`<div class="edition-sample" style="background:${background};color:${foreground(background,['#18232a','#ffffff'])};${extra}">${body}</div>`;
 const band=(color,width)=>`<i style="background:${color};flex:${width||1}"></i>`;
 const caption=text=>`<figcaption>${text}</figcaption>`;
@@ -12,6 +12,10 @@ export function editorialPreview(post,notes) {
   const [a,b,c,d,e]=colors;
   let title,body;
   switch(post.slug) {
+    case 'autumn-composed-color-palette':
+      title='An ivory note inside a copper edge';
+      body=`<figure>${block(a,`<div style="height:12px;background:${b};margin-bottom:22px"></div><small>A LITTLE CORRESPONDENCE</small><strong style="color:${e}">With warm<br>regards.</strong><div style="background:${c};height:54px;margin-top:22px"></div>`,`color:${e};border:6px solid ${d}`)}${caption('Ivory holds umber lettering. Copper makes the outer edge, linen marks the top and taupe fills the lower panel. The three middle tones have space to read as separate surfaces.')}</figure>`;
+      break;
     case 'summer-audacious-color-palette':
       title='A lime cover with a violet spine';
       body=`<figure>${block(b,`<div class="edition-cover"><div style="background:${d};border-right:4px solid ${a}"></div><div><small>STUDIO EDITION</small><strong>Make<br>an entrance.</strong><div style="height:34px;background:${c};border-bottom:4px solid ${a}"></div></div></div>`,`color:${e}`)}${caption('Charcoal words sit on lime. A mist divider separates the violet spine, and a chartreuse block closes the lower edge. All five colours keep their own visible area.')}</figure>`;

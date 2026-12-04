@@ -1,5 +1,50 @@
 export const dailyPalettes = [
   {
+    "slug": "autumn-composed-color-palette",
+    "title": "Autumn composed color palette",
+    "image": "autumn-composed-color-palette.png",
+    "imageWidth": 1200,
+    "imageHeight": 1200,
+    "labels": [
+      "Autumn",
+      "Neutral",
+      "Brown",
+      "Orange",
+      "White"
+    ],
+    "palette": [
+      [
+        "Soft Ivory",
+        "EDEDE5"
+      ],
+      [
+        "Warm Linen",
+        "CFB6A2"
+      ],
+      [
+        "Quiet Taupe",
+        "AD9281"
+      ],
+      [
+        "Muted Copper",
+        "BF835F"
+      ],
+      [
+        "Deep Umber",
+        "573722"
+      ]
+    ],
+    "photoCredit": {
+      "name": "Chloe Bolton",
+      "profileUrl": "https://unsplash.com/@crystalmind_design",
+      "source": "Unsplash",
+      "photoUrl": "https://unsplash.com/photos/R0qthXq3jec"
+    },
+    "datePublished": "2026-12-04",
+    "published": true,
+    "sections": []
+  },
+  {
     "slug": "summer-audacious-color-palette",
     "title": "Summer audacious color palette",
     "image": "summer-audacious-color-palette.png",
