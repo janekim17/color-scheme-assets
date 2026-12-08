@@ -366,5 +366,17 @@ export const paletteNotes = {
   "autumn-composed-color-palette": [
     "A quiet neutral range with a copper inflection",
     "Soft Ivory gives this group a clean light end, while Warm Linen and Quiet Taupe form two gently stepped middle tones. Muted Copper adds a warmer orange note without turning the combination vivid. Deep Umber is the only truly dark colour, so it gives the quieter tones a clear reading edge. The small note below keeps copper around the perimeter and linen along the top. Ivory carries umber lettering; taupe forms a broad lower panel. The middle colours stay visible as surfaces rather than small text, preserving the soft character without making the words difficult to read."
+  ],
+  "winter-tranquil-color-palette": [
+    "Soft warmth against a cooler blue range",
+    "Quiet Rose and Soft Mauve introduce a muted warmth beside the cooler pair of Cool Silver and Muted Slate. Deep Charcoal gives the group a firm dark end without adding another strong hue. The contrast comes from temperature as much as depth: the rose feels warmer when it meets the blue-gray tones. In the small cover below, rose carries charcoal wording while mauve, silver and slate form three separate rounded tabs. Their changing heights make the cooler progression visible without turning the middle colours into small text."
+  ],
+  "vintage-collected-color-palette": [
+    "Pale sage, softened gold and a deep bronze anchor",
+    "Warm Cream and Pale Sage share the light end but pull in different directions: one is warmer, the other cooler and greener. Muted Olive links that pale green to Antique Gold, creating a restrained yellow-green middle. Deep Bronze makes the four softer colours feel more substantial. The small invitation below gives bronze most of the space, with cream wording and a sage inner panel. Olive and gold remain uninterrupted bands, allowing their close depth and different hues to be compared without competing lettering."
+  ],
+  "vintage-tender-color-palette": [
+    "A rose progression with a warm dark finish",
+    "Muted Blush, Quiet Rose and Deep Rose make a close family of softened pinks, moving from a light surface towards a browner, deeper accent. Soft Porcelain opens the range, while Cocoa Ink provides a warm dark end. The attraction is the gradual shift within the rose colours, rather than a sharp complementary contrast. The split label below places porcelain lettering on a cocoa panel. Blush fills the other half, with quiet rose and deep rose stacked inside it. Separating the three pinks into larger blocks makes their differences easier to see."
   ]
 };

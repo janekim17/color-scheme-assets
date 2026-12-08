@@ -1,6 +1,6 @@
 import {foreground,luminance} from './color-roles.mjs';
 
-const supported = new Set(['autumn-composed','summer-audacious','vintage-poised','winter-clear','summer-dynamic','summer-radiant','winter-electric','vintage-serene','autumn-refined','summer-sunlit','autumn-vibrant','autumn-rust','winter-blue','autumn-amber','vintage-neutral','winter-frosted'].map(s=>s+'-color-palette'));
+const supported = new Set(['winter-tranquil','vintage-collected','vintage-tender','autumn-composed','summer-audacious','vintage-poised','winter-clear','summer-dynamic','summer-radiant','winter-electric','vintage-serene','autumn-refined','summer-sunlit','autumn-vibrant','autumn-rust','winter-blue','autumn-amber','vintage-neutral','winter-frosted'].map(s=>s+'-color-palette'));
 const block=(background,body,extra='')=>`<div class="edition-sample" style="background:${background};color:${foreground(background,['#18232a','#ffffff'])};${extra}">${body}</div>`;
 const band=(color,width)=>`<i style="background:${color};flex:${width||1}"></i>`;
 const caption=text=>`<figcaption>${text}</figcaption>`;
@@ -12,6 +12,15 @@ export function editorialPreview(post,notes) {
   const [a,b,c,d,e]=colors;
   let title,body;
   switch(post.slug) {
+case 'winter-tranquil-color-palette':
+ title='A warm cover with three cooler tabs';
+ body=`<figure>${block(a,`<small>STUDIO JOURNAL</small><strong>Room to<br>pause.</strong><div class="edition-tabs">${band(b)}${band(c)}${band(d)}</div>`,`color:${e}`)}${caption('Rose carries charcoal wording. Mauve, silver and slate make three separate tabs, keeping the quieter colour changes visible.')}</figure>`;break;
+case 'vintage-collected-color-palette':
+ title='A bronze invitation with a sage inset';
+ body=`<figure>${block(e,`<small style="color:${a}">AN INVITATION</small><strong style="color:${a}">A considered<br>gathering.</strong><div style="background:${b};padding:16px"><div class="edition-bands edition-tall">${band(c)}${band(d)}</div></div>`)}${caption('Bronze holds cream lettering. The sage inset surrounds olive and gold bands; the related middle colours stay free of small words.')}</figure>`;break;
+case 'vintage-tender-color-palette':
+ title='A split label with three rose layers';
+ body=`<figure><div class="edition-ticket">${block(e,`<small>STUDIO COLLECTION</small><strong>Something<br>gentle.</strong>`,`color:${a}`)}<div style="background:${b};padding:18px"><div style="width:100%;display:grid;gap:9px"><div style="height:58px;background:${c}"></div><div style="height:58px;background:${d}"></div></div></div></div>${caption('Porcelain wording sits on cocoa. Blush frames two rose panels, so each step in the pink range has its own area.')}</figure>`;break;
     case 'autumn-composed-color-palette':
       title='An ivory note inside a copper edge';
       body=`<figure>${block(a,`<div style="height:12px;background:${b};margin-bottom:22px"></div><small>A LITTLE CORRESPONDENCE</small><strong style="color:${e}">With warm<br>regards.</strong><div style="background:${c};height:54px;margin-top:22px"></div>`,`color:${e};border:6px solid ${d}`)}${caption('Ivory holds umber lettering. Copper makes the outer edge, linen marks the top and taupe fills the lower panel. The three middle tones have space to read as separate surfaces.')}</figure>`;

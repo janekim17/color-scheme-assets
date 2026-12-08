@@ -1,5 +1,140 @@
 export const dailyPalettes = [
   {
+    "slug": "vintage-tender-color-palette",
+    "title": "Vintage tender color palette",
+    "image": "vintage-tender-color-palette.png",
+    "imageWidth": 1200,
+    "imageHeight": 1200,
+    "palette": [
+      [
+        "Soft Porcelain",
+        "F4F0ED"
+      ],
+      [
+        "Muted Blush",
+        "D5B9B5"
+      ],
+      [
+        "Quiet Rose",
+        "A07A77"
+      ],
+      [
+        "Deep Rose",
+        "8E5C55"
+      ],
+      [
+        "Cocoa Ink",
+        "2E2520"
+      ]
+    ],
+    "labels": [
+      "Vintage",
+      "Pastel",
+      "Pink",
+      "Brown",
+      "White"
+    ],
+    "photoCredit": {
+      "name": "Sixteen Miles Out",
+      "profileUrl": "https://unsplash.com/@sixteenmilesout",
+      "source": "Unsplash",
+      "photoUrl": "https://unsplash.com/photos/8B925jkxa7M"
+    },
+    "datePublished": "2026-12-08",
+    "published": true,
+    "sections": []
+  },
+  {
+    "slug": "vintage-collected-color-palette",
+    "title": "Vintage collected color palette",
+    "image": "vintage-collected-color-palette.png",
+    "imageWidth": 1200,
+    "imageHeight": 1200,
+    "palette": [
+      [
+        "Warm Cream",
+        "EFDECA"
+      ],
+      [
+        "Pale Sage",
+        "C3CDC4"
+      ],
+      [
+        "Muted Olive",
+        "797D40"
+      ],
+      [
+        "Antique Gold",
+        "A1832B"
+      ],
+      [
+        "Deep Bronze",
+        "2A220F"
+      ]
+    ],
+    "labels": [
+      "Vintage",
+      "Neutral",
+      "Green",
+      "Yellow",
+      "Brown"
+    ],
+    "photoCredit": {
+      "name": "Anastase Maragos",
+      "profileUrl": "https://unsplash.com/@visualsbyroyalz",
+      "source": "Unsplash",
+      "photoUrl": "https://unsplash.com/photos/C6IbKIvTImg"
+    },
+    "datePublished": "2026-12-08",
+    "published": true,
+    "sections": []
+  },
+  {
+    "slug": "winter-tranquil-color-palette",
+    "title": "Winter tranquil color palette",
+    "image": "winter-tranquil-color-palette.png",
+    "imageWidth": 1200,
+    "imageHeight": 1200,
+    "palette": [
+      [
+        "Quiet Rose",
+        "CFB1A9"
+      ],
+      [
+        "Soft Mauve",
+        "AF969A"
+      ],
+      [
+        "Cool Silver",
+        "ABB5BE"
+      ],
+      [
+        "Muted Slate",
+        "697D95"
+      ],
+      [
+        "Deep Charcoal",
+        "202427"
+      ]
+    ],
+    "labels": [
+      "Winter",
+      "Pastel",
+      "Pink",
+      "Blue",
+      "Gray"
+    ],
+    "photoCredit": {
+      "name": "Shutter Speed",
+      "profileUrl": "https://unsplash.com/@shutter_speed_",
+      "source": "Unsplash",
+      "photoUrl": "https://unsplash.com/photos/gH2wZOYK-KQ"
+    },
+    "datePublished": "2026-12-08",
+    "published": true,
+    "sections": []
+  },
+  {
     "slug": "autumn-composed-color-palette",
     "title": "Autumn composed color palette",
     "image": "autumn-composed-color-palette.png",
