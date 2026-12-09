@@ -7,3 +7,5 @@
 .pe-cup-stage>.pe-surface{display:flow-root}
 
 @media(max-width:360px){.pe-tags .pe-title,.pe-exhibition .pe-title,.pe-architecture .pe-title,.pe-bookmark-wrap .pe-title{font-size:22px!important}.pe-cover-columns .pe-title{font-size:23px!important}.pe-stationery-pack .pe-title{font-size:20px!important}[data-palette-edition="summer-audacious-color-palette"] .pe-title{font-size:32px!important}.pe-bookmark-wrap>.pe-surface:last-child{padding-left:13px!important;padding-right:13px!important}}
+
+.palette-edition .pe-colour-context{margin-top:24px}.palette-edition .pe-colour-context h3,.palette-edition .pe-placement-notes h3{font:600 17px/1.5 Arial,sans-serif;letter-spacing:0;color:#283d42;margin:0 0 12px}.palette-edition .pe-placement-notes{margin-top:27px;max-width:68ch}.palette-edition .pe-placement-notes p{font-size:15px;line-height:1.85;color:#3f4c45;margin:0 0 16px}.palette-edition .pe-placement-notes p:last-child{margin-bottom:0}@media(max-width:600px){.palette-edition .pe-colour-context h3,.palette-edition .pe-placement-notes h3{font-size:16px}.palette-edition .pe-placement-notes p{font-size:15px;line-height:1.85}}

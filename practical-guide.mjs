@@ -1,3 +1,4 @@
-import {paletteEdition,paletteEditions} from './palette-editions.mjs?v=20261209-palette';
-export function revisePost(post){const edition=paletteEditions[post.slug];if(!edition)throw Error('Missing palette introduction '+post.slug);return {...post,dateModified:'2026-12-09',deck:post.palette.map(([name])=>name).join(', ')+'. Explore five colours and copy their HEX values.',sections:[[edition.heading,edition.intro]]};}
+import {paletteEdition,paletteEditions} from './palette-editions.mjs?v=20261209-palette-depth';
+import {paletteDepth} from './palette-depth.mjs';
+export function revisePost(post){const edition=paletteEditions[post.slug],depth=paletteDepth[post.slug];if(!edition||!depth)throw Error('Missing palette introduction '+post.slug);return {...post,dateModified:'2026-12-09',deck:post.palette.map(([name])=>name).join(', ')+'. Explore five colours and copy their HEX values.',sections:[[edition.heading,depth.lead],[depth.heading,depth.colour],[depth.reasonHeading,depth.reason.join('\n\n')]]};}
 export const practicalGuide=paletteEdition;
