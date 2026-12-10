@@ -1,5 +1,52 @@
 export const dailyPalettes = [
   {
+    "slug": "summer-joyful-color-palette",
+    "title": "Summer joyful color palette",
+    "image": "summer-joyful-color-palette.png",
+    "imageWidth": 1200,
+    "imageHeight": 1200,
+    "palette": [
+      [
+        "Pale Lilac",
+        "EFE1F0"
+      ],
+      [
+        "Quiet Lavender",
+        "CDB6E4"
+      ],
+      [
+        "Clear Yellow",
+        "FEDF0A"
+      ],
+      [
+        "Warm Amber",
+        "E67E00"
+      ],
+      [
+        "Muted Plum",
+        "7E4963"
+      ]
+    ],
+    "labels": [
+      "Summer",
+      "Vivid",
+      "Purple",
+      "Yellow",
+      "Orange",
+      "White"
+    ],
+    "photoCredit": {
+      "name": "Danielle Suijkerbuijk",
+      "profileUrl": "https://unsplash.com/@vandaantje",
+      "source": "Unsplash",
+      "photoUrl": "https://unsplash.com/photos/5nezRkVnJ6U"
+    },
+    "datePublished": "2026-12-10",
+    "dateModified": "2026-12-10",
+    "published": true,
+    "sections": []
+  },
+  {
     "slug": "vintage-tender-color-palette",
     "title": "Vintage tender color palette",
     "image": "vintage-tender-color-palette.png",
