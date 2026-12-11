@@ -1,4 +1,4 @@
-import {seasonalLessons,seasonalLessonCards} from './seasonal-lessons.mjs?v=20261210-daily';
+import {seasonalLessons,seasonalLessonCards} from './seasonal-lessons.mjs?v=20261211-editorial';
 import {linkedPagination} from './pagination.mjs';
 import {balanceSlug,balanceTitle} from './color-balance.mjs';
 export const guideSlug='hex-rgb-cmyk-guide';
@@ -8,7 +8,7 @@ export const guideLessons=[
   {slug:guideSlug,title:guideTitle,image:'color-101-color-formats.svg',category:'01 / Color fundamentals',description:'One color, different ways to describe it. Learn which values belong in your digital and print workflow.'},
   {slug:balanceSlug,title:balanceTitle,image:'color-101-palette-balance.svg',category:'02 / Color in practice',description:'Five equal swatches do not need five equal jobs. Turn a palette into a composition with a clear focal point.'},
   ...seasonalLessons
-].map(g=>Object.assign(g,{image:'color101-cover-'+Number.parseInt(g.category,10)+'.svg',dateModified:g.dateModified||'2026-12-09'})).toSorted((a,b)=>Number.parseInt(b.category,10)-Number.parseInt(a.category,10));
+].map(g=>Object.assign(g,{image:'color101-cover-'+Number.parseInt(g.category,10)+'.svg',dateModified:'2026-12-11'})).toSorted((a,b)=>Number.parseInt(b.category,10)-Number.parseInt(a.category,10));
 export const guidePageCount=Math.ceil(guideLessons.length/6);
 export const guidePageUrl=page=>page===1?'color-101.html':'color-101-page-'+page+'.html';
 export function guideHub(page=1){
