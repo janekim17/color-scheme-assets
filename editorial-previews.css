@@ -15,3 +15,5 @@
 .palette-edition .pe-placement-notes .pe-original-label{font-size:12px;line-height:1.5;color:#526657;margin:0 0 7px}
 
 .pe-joyful-programme{display:grid;grid-template-columns:1fr 1fr;gap:3px}@media(max-width:600px){.pe-joyful-programme>.pe-surface{padding-left:14px!important;padding-right:14px!important}.pe-joyful-programme .pe-title{font-size:27px!important}.pe-joyful-programme .pe-surface .pe-surface{padding-left:12px!important;padding-right:12px!important}}@media(max-width:360px){.pe-joyful-programme .pe-title{font-size:23px!important}}
+
+.pe-confident-poster{width:min(100%,330px);margin:auto;box-shadow:0 8px 18px #18232a20}.pe-confident-graphic{display:grid;grid-template-columns:minmax(0,1fr) 34px}.pe-confident-poster .pe-kicker{letter-spacing:1.3px;font-size:10px}.pe-confident-poster .pe-title{max-width:100%;overflow-wrap:normal}@media(max-width:380px){.pe-confident-poster .pe-title{font-size:30px!important}}

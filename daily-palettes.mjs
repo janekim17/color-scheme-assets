@@ -1,4 +1,52 @@
 export const dailyPalettes = [
+{
+  "slug": "winter-confident-color-palette",
+  "title": "Winter confident color palette",
+  "image": "winter-confident-color-palette.png",
+  "imageWidth": 1200,
+  "imageHeight": 1200,
+  "palette": [
+    [
+      "Soft Chalk",
+      "ECE6E6"
+    ],
+    [
+      "Open Sky",
+      "7DB2D1"
+    ],
+    [
+      "Focused Teal",
+      "0E7B9C"
+    ],
+    [
+      "Signal Red",
+      "C20001"
+    ],
+    [
+      "Deep Ink",
+      "081B21"
+    ]
+  ],
+  "labels": [
+    "Winter",
+    "Vivid",
+    "Blue",
+    "Teal",
+    "Red",
+    "White",
+    "Black"
+  ],
+  "photoCredit": {
+    "name": "Clark Van Der Beken",
+    "profileUrl": "https://unsplash.com/@snapsbyclark",
+    "source": "Unsplash",
+    "photoUrl": "https://unsplash.com/photos/ihgvzOcEB2Q"
+  },
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "published": true,
+  "sections": []
+},
   {
     "slug": "summer-joyful-color-palette",
     "title": "Summer joyful color palette",
