@@ -1,5 +1,51 @@
 export const dailyPalettes = [
 {
+  "slug": "winter-luminous-color-palette",
+  "title": "Winter luminous color palette",
+  "image": "winter-luminous-color-palette.png",
+  "imageWidth": 1200,
+  "imageHeight": 1200,
+  "palette": [
+    [
+      "Pale Glow",
+      "FFCFFF"
+    ],
+    [
+      "Lively Pink",
+      "FF98D3"
+    ],
+    [
+      "Clear Violet",
+      "C677F6"
+    ],
+    [
+      "Deep Violet",
+      "4628A2"
+    ],
+    [
+      "Midnight Indigo",
+      "130E51"
+    ]
+  ],
+  "labels": [
+    "Winter",
+    "Vivid",
+    "Purple",
+    "Pink",
+    "Blue"
+  ],
+  "photoCredit": {
+    "name": "Bryan White",
+    "profileUrl": "https://unsplash.com/@crvscience",
+    "source": "Unsplash",
+    "photoUrl": "https://unsplash.com/photos/gzS6SiAHbgs"
+  },
+  "datePublished": "2026-12-14",
+  "dateModified": "2026-12-14",
+  "published": true,
+  "sections": []
+},
+{
   "slug": "winter-confident-color-palette",
   "title": "Winter confident color palette",
   "image": "winter-confident-color-palette.png",
