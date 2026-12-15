@@ -1,3 +1,4 @@
+import {buoyantEdition} from './dec15-palette.mjs';
 import {luminousEdition} from './dec14-palette.mjs';
 import {confidentEdition} from './dec11-palette.mjs';
 import {joyfulEdition} from './dec10-palette.mjs';
@@ -6,11 +7,11 @@ import second from './palette-editions-11.mjs';
 import third from './palette-editions-21.mjs';
 import fourth from './palette-editions-31.mjs';
 import {contrast} from './color-roles.mjs';
-import {paletteComparisons} from './palette-comparisons.mjs?v=20261214-daily';
+import {paletteComparisons} from './palette-comparisons.mjs?v=20261215-daily';
 import {plainPaletteText as plain} from './palette-plain-language.mjs';
-import {paletteDepth} from './palette-depth.mjs?v=20261214-daily';
+import {paletteDepth} from './palette-depth.mjs?v=20261215-daily';
 import {paletteEvidence} from './palette-evidence.mjs';
-export const paletteEditions=Object.fromEntries(Object.entries({...first,...second,...third,...fourth,'summer-joyful':joyfulEdition,'winter-confident':confidentEdition,'winter-luminous':luminousEdition}).map(([slug,data])=>[slug+'-color-palette',{...data,heading:plain(data.heading),intro:plain(data.intro),caption:plain(data.caption)}]));
+export const paletteEditions=Object.fromEntries(Object.entries({...first,...second,...third,...fourth,'summer-joyful':joyfulEdition,'winter-confident':confidentEdition,'winter-luminous':luminousEdition,'summer-buoyant':buoyantEdition}).map(([slug,data])=>[slug+'-color-palette',{...data,heading:plain(data.heading),intro:plain(data.intro),caption:plain(data.caption)}]));
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function paletteArtwork(post,version='original'){
  const edition=paletteEditions[post.slug],choice=paletteComparisons[post.slug];

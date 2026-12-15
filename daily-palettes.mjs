@@ -1,5 +1,52 @@
 export const dailyPalettes = [
 {
+  "slug": "summer-buoyant-color-palette",
+  "title": "Summer buoyant color palette",
+  "image": "summer-buoyant-color-palette.png",
+  "imageWidth": 1200,
+  "imageHeight": 1200,
+  "palette": [
+    [
+      "Soft Blush",
+      "FFF2F2"
+    ],
+    [
+      "Warm Gold",
+      "FFCA6D"
+    ],
+    [
+      "Clear Coral",
+      "FE8E78"
+    ],
+    [
+      "Focused Crimson",
+      "CF0B33"
+    ],
+    [
+      "Dark Crimson",
+      "6E000F"
+    ]
+  ],
+  "labels": [
+    "Summer",
+    "Vivid",
+    "Yellow",
+    "Orange",
+    "Pink",
+    "Red"
+  ],
+  "photoCredit": {
+    "name": "Rayia Soderberg",
+    "profileUrl": "https://unsplash.com/@rayia",
+    "source": "Unsplash",
+    "photoUrl": "https://unsplash.com/photos/ezSFnAFi9hY"
+  },
+  "datePublished": "2026-12-15",
+  "dateModified": "2026-12-15",
+  "published": true,
+  "sections": []
+},
+{
   "slug": "winter-luminous-color-palette",
   "title": "Winter luminous color palette",
   "image": "winter-luminous-color-palette.png",
