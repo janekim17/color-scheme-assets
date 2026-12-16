@@ -1,5 +1,53 @@
 export const dailyPalettes = [
 {
+  "slug": "winter-assured-color-palette",
+  "title": "Winter assured color palette",
+  "image": "winter-assured-color-palette.png",
+  "imageWidth": 1200,
+  "imageHeight": 1200,
+  "palette": [
+    [
+      "Soft Porcelain",
+      "F3F5F4"
+    ],
+    [
+      "Warm Bronze",
+      "B38051"
+    ],
+    [
+      "Clear Teal",
+      "098E93"
+    ],
+    [
+      "Assured Blue",
+      "2267AA"
+    ],
+    [
+      "Deep Olive Black",
+      "1F1D10"
+    ]
+  ],
+  "labels": [
+    "Winter",
+    "Vivid",
+    "Teal",
+    "Blue",
+    "Brown",
+    "White",
+    "Black"
+  ],
+  "photoCredit": {
+    "name": "Uriel Soberanes",
+    "profileUrl": "https://unsplash.com/@soberanes",
+    "source": "Unsplash",
+    "photoUrl": "https://unsplash.com/photos/JQiUriC3SDg"
+  },
+  "datePublished": "2026-12-16",
+  "dateModified": "2026-12-16",
+  "published": true,
+  "sections": []
+},
+{
   "slug": "summer-buoyant-color-palette",
   "title": "Summer buoyant color palette",
   "image": "summer-buoyant-color-palette.png",

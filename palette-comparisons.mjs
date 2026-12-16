@@ -1,3 +1,4 @@
+import {assuredComparison} from './dec16-palette.mjs';
 import {buoyantComparison} from './dec15-palette.mjs';
 import {luminousComparison} from './dec14-palette.mjs';
 import {confidentComparison} from './dec11-palette.mjs';
@@ -5,7 +6,7 @@ const swap=(a,b)=>({swap:[a,b]});
 const edit=(...pairs)=>({replace:pairs});
 const entry=(original,variation,note,change)=>({original,variation,note,...change});
 import {joyfulComparison} from './dec10-palette.mjs';
-const choices={'summer-buoyant':buoyantComparison,'winter-luminous':luminousComparison,'winter-confident':confidentComparison,'summer-joyful':joyfulComparison,
+const choices={'winter-assured':assuredComparison,'summer-buoyant':buoyantComparison,'winter-luminous':luminousComparison,'winter-confident':confidentComparison,'summer-joyful':joyfulComparison,
 'vintage-tender':entry('Paler left box','Darker left box','Swap Muted Blush and Deep Rose across the packages. The left box now has a darker pink face, while the right becomes paler. The shapes stay the same; the darker pink simply takes a different amount and position of space.',swap(1,3)),
 'vintage-collected':entry('Bronze outside','Sage outside','Swap Deep Bronze and Pale Sage. The outside becomes lighter and greener, while the inner reading panel becomes dark. The cream, olive and gold keep their places, making the change of the two large surfaces easy to spot.',swap(4,1)),
 'winter-tranquil':entry('Rose cover','Silver cover','Swap Quiet Rose and Cool Silver. The cover becomes cooler and the inside warmer. The dark spine and the smaller mauve and slate areas stay in place, so you can compare the effect of changing the two large page colours.',swap(0,2)),
