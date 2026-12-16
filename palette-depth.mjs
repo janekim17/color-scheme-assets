@@ -1,4 +1,4 @@
-import {assuredDepth} from './dec16-palette.mjs';
+import {assuredDepth} from './assured-palette.mjs';
 import {buoyantDepth} from './dec15-palette.mjs';
 import {luminousDepth} from './dec14-palette.mjs';
 import {confidentDepth} from './dec11-palette.mjs';

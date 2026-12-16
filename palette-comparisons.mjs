@@ -1,4 +1,4 @@
-import {assuredComparison} from './dec16-palette.mjs';
+import {assuredComparison} from './assured-palette.mjs';
 import {buoyantComparison} from './dec15-palette.mjs';
 import {luminousComparison} from './dec14-palette.mjs';
 import {confidentComparison} from './dec11-palette.mjs';
