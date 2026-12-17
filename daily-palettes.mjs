@@ -1,5 +1,53 @@
 export const dailyPalettes = [
 {
+  "slug": "summer-breezy-color-palette",
+  "title": "Summer breezy color palette",
+  "image": "summer-breezy-color-palette.png",
+  "imageWidth": 1200,
+  "imageHeight": 1200,
+  "palette": [
+    [
+      "Soft Ice",
+      "F7F8FD"
+    ],
+    [
+      "Pale Blue",
+      "A5C5EC"
+    ],
+    [
+      "Coral",
+      "F5805F"
+    ],
+    [
+      "Clear Red",
+      "D10B1C"
+    ],
+    [
+      "Dark Plum",
+      "53293D"
+    ]
+  ],
+  "labels": [
+    "Summer",
+    "Vivid",
+    "Blue",
+    "Orange",
+    "Red",
+    "Purple",
+    "White"
+  ],
+  "photoCredit": {
+    "name": "Zhen Yao",
+    "profileUrl": "https://unsplash.com/@rex_filmer",
+    "source": "Unsplash",
+    "photoUrl": "https://unsplash.com/photos/x_i8Mh2lLFc"
+  },
+  "datePublished": "2026-12-17",
+  "dateModified": "2026-12-17",
+  "published": true,
+  "sections": []
+},
+{
   "slug": "winter-assured-color-palette",
   "title": "Winter assured color palette",
   "image": "winter-assured-color-palette.png",

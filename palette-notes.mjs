@@ -1,2 +1,2 @@
-import {paletteEditions} from './palette-editions.mjs?v=20261216-ready';
+import {paletteEditions} from './palette-editions.mjs?v=20261217-daily';
 export const paletteNotes=Object.fromEntries(Object.entries(paletteEditions).map(([slug,data])=>[slug,[data.heading,data.intro]]));

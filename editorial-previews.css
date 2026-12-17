@@ -23,3 +23,5 @@
 .pe-buoyant-card{width:min(100%,330px);margin:auto;box-shadow:0 9px 18px #6e000f20}.pe-buoyant-panels{display:grid;grid-template-columns:minmax(0,1fr) 42px}.pe-buoyant-card .pe-kicker{font-size:9px;letter-spacing:1.1px}.pe-buoyant-card .pe-title{margin-top:23px;position:relative;z-index:1}@media(max-width:380px){.pe-buoyant-card .pe-title{font-size:29px!important}.pe-buoyant-panels{grid-template-columns:minmax(0,1fr) 33px}}
 
 .pe-assured-book{position:relative;width:min(100%,258px);margin:6px auto;filter:drop-shadow(0 8px 8px #1f1d1022)}.pe-assured-copy{position:relative;z-index:1}.pe-assured-copy .pe-kicker{font-size:8px;letter-spacing:1px}.pe-assured-copy .pe-title{margin-top:20px}.pe-assured-motif{position:absolute;left:31px;right:17px;bottom:0;height:159px}
+
+.pe-breezy-package{width:min(100%,290px);margin:auto;box-shadow:0 8px 18px #53293d20}.pe-breezy-package .pe-kicker{font-size:8px;letter-spacing:.7px}.pe-breezy-package .pe-title{margin-top:15px}
