@@ -1,5 +1,52 @@
 export const dailyPalettes = [
 {
+  "slug": "summer-expressive-color-palette",
+  "title": "Summer expressive color palette",
+  "image": "summer-expressive-color-palette.png",
+  "imageWidth": 1200,
+  "imageHeight": 1200,
+  "palette": [
+    [
+      "Warm Beige",
+      "D4C6B9"
+    ],
+    [
+      "Golden Yellow",
+      "F8AB03"
+    ],
+    [
+      "Clear Teal",
+      "2E939B"
+    ],
+    [
+      "Deep Blue",
+      "196481"
+    ],
+    [
+      "Deep Espresso",
+      "21190E"
+    ]
+  ],
+  "labels": [
+    "Summer",
+    "Vivid",
+    "Teal",
+    "Blue",
+    "Yellow",
+    "Brown"
+  ],
+  "photoCredit": {
+    "name": "Jean-Philippe Delberghe",
+    "profileUrl": "https://unsplash.com/@jipy32",
+    "source": "Unsplash",
+    "photoUrl": "https://unsplash.com/photos/n0uRXGaHesY"
+  },
+  "datePublished": "2026-12-23",
+  "dateModified": "2026-12-23",
+  "published": true,
+  "sections": []
+},
+{
   "slug": "summer-breezy-color-palette",
   "title": "Summer breezy color palette",
   "image": "summer-breezy-color-palette.png",

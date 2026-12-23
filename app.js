@@ -1,4 +1,4 @@
-import {posts,seasons,tones,colors,info} from './content.mjs?v=20261223-tiffany';
+import {posts,seasons,tones,colors,info} from './content.mjs?v=20261223-palette';
 import {listing,esc,matches,card} from './render.mjs?v=20261223-tiffany';
 const main=document.querySelector('main'), panel=document.querySelector('.panel'), toggle=document.querySelector('.menu-toggle');
 const params=new URLSearchParams(location.search);
