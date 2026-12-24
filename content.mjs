@@ -1,5 +1,5 @@
-import {dailyPalettes} from './daily-palettes.mjs?v=20261223-palette';
-import {revisePost} from './practical-guide.mjs?v=20261223-tiffany';
+import {dailyPalettes} from './daily-palettes.mjs?v=20261224-pair';
+import {revisePost} from './practical-guide.mjs?v=20261224-pair';
 import {siteInformation} from './site-information.mjs';
 import {seasonalPosts} from './seasonal-guides.mjs';
 import {winterPost} from './winter-guide.mjs';

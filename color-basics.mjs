@@ -1,4 +1,4 @@
-import {seasonalLessons,seasonalLessonCards} from './seasonal-lessons.mjs?v=20261223-tiffany';
+import {seasonalLessons,seasonalLessonCards} from './seasonal-lessons.mjs?v=20261224-pair';
 import {linkedPagination} from './pagination.mjs';
 import {balanceSlug,balanceTitle} from './color-balance.mjs';
 export const guideSlug='hex-rgb-cmyk-guide';

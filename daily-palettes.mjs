@@ -1,5 +1,52 @@
 export const dailyPalettes = [
 {
+  "slug": "spring-composed-color-palette",
+  "title": "Spring composed color palette",
+  "image": "spring-composed-color-palette.png",
+  "imageWidth": 1200,
+  "imageHeight": 1200,
+  "palette": [
+    [
+      "Pale Blush",
+      "EAC4C3"
+    ],
+    [
+      "Dusty Rose",
+      "D08F8D"
+    ],
+    [
+      "Clay Rose",
+      "BA6F69"
+    ],
+    [
+      "Muted Sage",
+      "889569"
+    ],
+    [
+      "Earthy Red",
+      "89463D"
+    ]
+  ],
+  "labels": [
+    "Spring",
+    "Vintage",
+    "Pink",
+    "Red",
+    "Green",
+    "Brown"
+  ],
+  "photoCredit": {
+    "name": "Jason Leung",
+    "profileUrl": "https://unsplash.com/@ninjason",
+    "source": "Unsplash",
+    "photoUrl": "https://unsplash.com/photos/SuWriXhKRds"
+  },
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "published": true,
+  "sections": []
+},
+{
   "slug": "summer-expressive-color-palette",
   "title": "Summer expressive color palette",
   "image": "summer-expressive-color-palette.png",
