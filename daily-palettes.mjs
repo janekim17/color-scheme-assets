@@ -1,5 +1,51 @@
 export const dailyPalettes = [
 {
+  "slug": "vintage-spirited-color-palette",
+  "title": "Vintage spirited color palette",
+  "image": "vintage-spirited-color-palette.png",
+  "imageWidth": 1200,
+  "imageHeight": 1200,
+  "palette": [
+    [
+      "Pale Stone",
+      "EBDDDA"
+    ],
+    [
+      "Quiet Silver",
+      "ADAEA0"
+    ],
+    [
+      "Soft Coral",
+      "DB6A62"
+    ],
+    [
+      "Vermilion",
+      "BF3C20"
+    ],
+    [
+      "Blue Black",
+      "19242A"
+    ]
+  ],
+  "labels": [
+    "Vintage",
+    "Vivid",
+    "Red",
+    "Gray",
+    "Brown"
+  ],
+  "photoCredit": {
+    "name": "Baruk Granda",
+    "profileUrl": "https://unsplash.com/@barucho",
+    "source": "Unsplash",
+    "photoUrl": "https://unsplash.com/photos/L_wKXgdyweU"
+  },
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "published": true,
+  "sections": []
+},
+{
   "slug": "spring-composed-color-palette",
   "title": "Spring composed color palette",
   "image": "spring-composed-color-palette.png",
