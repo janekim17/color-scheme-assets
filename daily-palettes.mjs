@@ -1,5 +1,51 @@
 export const dailyPalettes = [
 {
+  "slug": "summer-intense-color-palette",
+  "title": "Summer intense color palette",
+  "image": "summer-intense-color-palette.png",
+  "imageWidth": 1200,
+  "imageHeight": 1200,
+  "palette": [
+    [
+      "Light Cyan",
+      "06D2EA"
+    ],
+    [
+      "Clear Teal Blue",
+      "0DB2D0"
+    ],
+    [
+      "Golden Orange",
+      "FF950E"
+    ],
+    [
+      "Hot Orange",
+      "FF630B"
+    ],
+    [
+      "Deep Navy",
+      "062343"
+    ]
+  ],
+  "labels": [
+    "Summer",
+    "Vivid",
+    "Teal",
+    "Blue",
+    "Orange"
+  ],
+  "photoCredit": {
+    "name": "Maxim Yuryshev",
+    "profileUrl": "https://unsplash.com/@maximyuryshev",
+    "source": "Unsplash",
+    "photoUrl": "https://unsplash.com/photos/oFJ8pUVR8jw"
+  },
+  "datePublished": "2026-12-26",
+  "dateModified": "2026-12-26",
+  "published": true,
+  "sections": []
+},
+{
   "slug": "vintage-spirited-color-palette",
   "title": "Vintage spirited color palette",
   "image": "vintage-spirited-color-palette.png",
