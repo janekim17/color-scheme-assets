@@ -2,6 +2,7 @@ import {weekendPalettes} from './weekend-palettes.mjs';
 // Each comparison is chosen for a specific relationship in this palette.
 // Indices are foreground, background; all colours come from the published five.
 export const paletteEvidence={
+'vintage-grounded':weekendPalettes['vintage-grounded'].evidence,
 'summer-intense':weekendPalettes['summer-intense'].evidence,
 'vintage-spirited':weekendPalettes['vintage-spirited'].evidence,
 'spring-composed':[3,0,4,'A green hue does not automatically make a strong reading pair.','Muted Sage lettering is less distinct on Pale Blush than Earthy Red lettering on the same paper. Sage is a seal rather than the message. Earthy Red gives the pale paper a stronger edge, but at 4.38:1 it still falls below the 4.5:1 benchmark for normal-sized text. The invitation uses red for its large headline and adds #18232A for smaller wording; the extra ink is not a sixth palette swatch.'],

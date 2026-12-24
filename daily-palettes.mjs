@@ -1,5 +1,52 @@
 export const dailyPalettes = [
 {
+  "slug": "vintage-grounded-color-palette",
+  "title": "Vintage grounded color palette",
+  "image": "vintage-grounded-color-palette.png",
+  "imageWidth": 1200,
+  "imageHeight": 1200,
+  "palette": [
+    [
+      "Pale Mauve",
+      "D2B5B9"
+    ],
+    [
+      "Dusty Pink",
+      "D09A98"
+    ],
+    [
+      "Golden Amber",
+      "EA982A"
+    ],
+    [
+      "Olive Gray",
+      "6B7C5C"
+    ],
+    [
+      "Deep Olive",
+      "334810"
+    ]
+  ],
+  "labels": [
+    "Vintage",
+    "Neutral",
+    "Pink",
+    "Green",
+    "Orange",
+    "Brown"
+  ],
+  "photoCredit": {
+    "name": "Jessica Kantak Bailey",
+    "profileUrl": "https://unsplash.com/@jkkantakbailey",
+    "source": "Unsplash",
+    "photoUrl": "https://unsplash.com/photos/RBbK4p-M7tI"
+  },
+  "datePublished": "2026-12-27",
+  "dateModified": "2026-12-27",
+  "published": true,
+  "sections": []
+},
+{
   "slug": "summer-intense-color-palette",
   "title": "Summer intense color palette",
   "image": "summer-intense-color-palette.png",
