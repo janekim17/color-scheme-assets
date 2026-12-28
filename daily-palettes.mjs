@@ -1,5 +1,51 @@
 export const dailyPalettes = [
 {
+  "slug": "summer-electric-color-palette",
+  "title": "Summer electric color palette",
+  "image": "summer-electric-color-palette.png",
+  "imageWidth": 1200,
+  "imageHeight": 1200,
+  "palette": [
+    [
+      "Muted Mauve",
+      "C6A7AD"
+    ],
+    [
+      "Golden Amber",
+      "E7A034"
+    ],
+    [
+      "Burnt Orange",
+      "C1600F"
+    ],
+    [
+      "Clear Blue",
+      "0994E9"
+    ],
+    [
+      "Deep Cobalt",
+      "011B7A"
+    ]
+  ],
+  "labels": [
+    "Summer",
+    "Vivid",
+    "Blue",
+    "Orange",
+    "Pink"
+  ],
+  "photoCredit": {
+    "name": "James Lee",
+    "profileUrl": "https://unsplash.com/@picsbyjameslee",
+    "source": "Unsplash",
+    "photoUrl": "https://unsplash.com/photos/knylDScLn5s"
+  },
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "published": true,
+  "sections": []
+},
+{
   "slug": "spring-cheerful-color-palette",
   "title": "Spring cheerful color palette",
   "image": "spring-cheerful-color-palette-v1.png",
