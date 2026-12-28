@@ -1,5 +1,51 @@
 export const dailyPalettes = [
 {
+  "slug": "spring-cheerful-color-palette",
+  "title": "Spring cheerful color palette",
+  "image": "spring-cheerful-color-palette.png",
+  "imageWidth": 1200,
+  "imageHeight": 1200,
+  "palette": [
+    [
+      "Pale Blush",
+      "E1CCD5"
+    ],
+    [
+      "Muted Gold",
+      "DAC46E"
+    ],
+    [
+      "Soft Citron",
+      "B1B963"
+    ],
+    [
+      "Quiet Mauve",
+      "BF7495"
+    ],
+    [
+      "Deep Rose",
+      "A53E6D"
+    ]
+  ],
+  "labels": [
+    "Spring",
+    "Pastel",
+    "Pink",
+    "Green",
+    "Yellow"
+  ],
+  "photoCredit": {
+    "name": "Melanie Kreutz",
+    "profileUrl": "https://unsplash.com/@melanie_kreutz",
+    "source": "Unsplash",
+    "photoUrl": "https://unsplash.com/photos/cSzyY2UaFSI"
+  },
+  "datePublished": "2026-12-28",
+  "dateModified": "2026-12-28",
+  "published": true,
+  "sections": []
+},
+{
   "slug": "vintage-grounded-color-palette",
   "title": "Vintage grounded color palette",
   "image": "vintage-grounded-color-palette.png",

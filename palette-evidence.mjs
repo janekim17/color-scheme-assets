@@ -1,7 +1,8 @@
+import {cheerfulEvidence} from './cheerful-palette.mjs';
 import {weekendPalettes} from './weekend-palettes.mjs';
 // Each comparison is chosen for a specific relationship in this palette.
 // Indices are foreground, background; all colours come from the published five.
-export const paletteEvidence={
+export const paletteEvidence={'spring-cheerful':cheerfulEvidence,
 'vintage-grounded':weekendPalettes['vintage-grounded'].evidence,
 'summer-intense':weekendPalettes['summer-intense'].evidence,
 'vintage-spirited':weekendPalettes['vintage-spirited'].evidence,
