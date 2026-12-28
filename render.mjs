@@ -1,5 +1,5 @@
 import {practicalGuide} from './practical-guide.mjs?v=20261228-pair';
-import {pickerInvitation} from './picker-invitation.mjs';
+import {pickerInvitation} from './picker-invitation.mjs?v=20261228-generator3';
 import {seasonalGuide} from './seasonal-guides.mjs';
 import {winterGuide} from './winter-guide.mjs';
 import {guideHub} from './color-basics.mjs?v=20261228-pair';
