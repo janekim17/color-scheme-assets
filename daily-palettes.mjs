@@ -2,7 +2,7 @@ export const dailyPalettes = [
 {
   "slug": "spring-cheerful-color-palette",
   "title": "Spring cheerful color palette",
-  "image": "spring-cheerful-color-palette.png",
+  "image": "spring-cheerful-color-palette-v1.png",
   "imageWidth": 1200,
   "imageHeight": 1200,
   "palette": [
