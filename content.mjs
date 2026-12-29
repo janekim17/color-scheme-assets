@@ -1,5 +1,5 @@
-import {dailyPalettes} from './daily-palettes.mjs?v=20261229-pair';
-import {revisePost} from './practical-guide.mjs?v=20261229-pair';
+import {dailyPalettes} from './daily-palettes.mjs?v=20261229-editorial';
+import {revisePost} from './practical-guide.mjs?v=20261229-editorial';
 import {siteInformation} from './site-information.mjs';
 import {seasonalPosts} from './seasonal-guides.mjs';
 import {winterPost} from './winter-guide.mjs';
@@ -88,7 +88,7 @@ const originalPosts = [...dailyPalettes, ...seasonalPosts, winterPost,
   }
 ];
 
-export const posts = originalPosts.map(p => revisePost(["autumn-rust-color-palette","winter-blue-color-palette","autumn-amber-color-palette","vintage-neutral-color-palette","winter-frosted-color-palette"].includes(p.slug) ? {...p,dateModified:"2026-11-30"} : p));
+export const posts = originalPosts.map(p => ({...revisePost(p),dateModified:"2026-12-29"}));
 
 export const info = {
   about:siteInformation.about,

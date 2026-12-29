@@ -1,4 +1,4 @@
-import {dailyColorLessons} from './daily-color-lessons.mjs?v=20261229-pair';
+import {dailyColorLessons} from './daily-color-lessons.mjs?v=20261229-editorial';
 import {octoberLessons} from './october-lessons.mjs';
 import {newPhotoLessons} from './new-photo-lessons.mjs';
 import {photoColorLesson} from './photo-color-lesson.mjs';
