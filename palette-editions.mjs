@@ -1,3 +1,4 @@
+import {livelyEdition} from './lively-palette.mjs';
 import {electricEdition} from './electric-palette.mjs';
 import {cheerfulEdition} from './cheerful-palette.mjs';
 import {weekendPalettes} from './weekend-palettes.mjs';
@@ -14,12 +15,12 @@ import second from './palette-editions-11.mjs';
 import third from './palette-editions-21.mjs';
 import fourth from './palette-editions-31.mjs';
 import {contrast} from './color-roles.mjs';
-import {paletteComparisons} from './palette-comparisons.mjs?v=20261229-editorial';
+import {paletteComparisons} from './palette-comparisons.mjs?v=20261230-palette';
 import {plainPaletteText as plain} from './palette-plain-language.mjs';
-import {paletteDepth} from './palette-depth.mjs?v=20261229-editorial';
+import {paletteDepth} from './palette-depth.mjs?v=20261230-palette';
 import {paletteEvidence} from './palette-evidence.mjs';
 import {paletteEditorialReview} from './palette-editorial-review.mjs';
-export const paletteEditions=Object.fromEntries(Object.entries({...first,'summer-electric':electricEdition,'spring-cheerful':cheerfulEdition,...second,...third,...fourth,'summer-joyful':joyfulEdition,'winter-confident':confidentEdition,'winter-luminous':luminousEdition,'summer-buoyant':buoyantEdition,'winter-assured':assuredEdition,'vintage-spirited':weekendPalettes['vintage-spirited'].edition,'summer-intense':weekendPalettes['summer-intense'].edition,'vintage-grounded':weekendPalettes['vintage-grounded'].edition,'spring-composed':roseSageEdition,'summer-expressive':expressiveEdition,'summer-breezy':breezyEdition}).map(([slug,data])=>[slug+'-color-palette',{...data,heading:plain(data.heading),intro:plain(data.intro),caption:plain(data.caption)}]));
+export const paletteEditions=Object.fromEntries(Object.entries({...first,'autumn-lively':livelyEdition,'summer-electric':electricEdition,'spring-cheerful':cheerfulEdition,...second,...third,...fourth,'summer-joyful':joyfulEdition,'winter-confident':confidentEdition,'winter-luminous':luminousEdition,'summer-buoyant':buoyantEdition,'winter-assured':assuredEdition,'vintage-spirited':weekendPalettes['vintage-spirited'].edition,'summer-intense':weekendPalettes['summer-intense'].edition,'vintage-grounded':weekendPalettes['vintage-grounded'].edition,'spring-composed':roseSageEdition,'summer-expressive':expressiveEdition,'summer-breezy':breezyEdition}).map(([slug,data])=>[slug+'-color-palette',{...data,heading:plain(data.heading),intro:plain(data.intro),caption:plain(data.caption)}]));
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function paletteArtwork(post,version='original'){
  const edition=paletteEditions[post.slug],choice=paletteComparisons[post.slug];

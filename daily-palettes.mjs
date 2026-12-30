@@ -1,5 +1,52 @@
 export const dailyPalettes = [
 {
+  "slug": "autumn-lively-color-palette",
+  "title": "Autumn lively color palette",
+  "image": "autumn-lively-color-palette.png",
+  "imageWidth": 1200,
+  "imageHeight": 1200,
+  "palette": [
+    [
+      "Warm Ivory",
+      "E3D0A8"
+    ],
+    [
+      "Golden Apricot",
+      "F0A13C"
+    ],
+    [
+      "Deep Teal",
+      "20666E"
+    ],
+    [
+      "Muted Mulberry",
+      "6D434F"
+    ],
+    [
+      "Quiet Sage",
+      "9AA793"
+    ]
+  ],
+  "labels": [
+    "Autumn",
+    "Vivid",
+    "Orange",
+    "Teal",
+    "Purple",
+    "Green"
+  ],
+  "photoCredit": {
+    "name": "Eirik Skarstein",
+    "profileUrl": "https://unsplash.com/@eskarstein",
+    "source": "Unsplash",
+    "photoUrl": "https://unsplash.com/photos/DF5tLkJ3Sv0"
+  },
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "published": true,
+  "sections": []
+},
+{
   "slug": "summer-electric-color-palette",
   "title": "Summer electric color palette",
   "image": "summer-electric-color-palette.png",
