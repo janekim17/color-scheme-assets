@@ -1,10 +1,11 @@
+import {exuberantEvidence} from './exuberant-palette.mjs';
 import {livelyEvidence} from './lively-palette.mjs';
 import {electricEvidence} from './electric-palette.mjs';
 import {cheerfulEvidence} from './cheerful-palette.mjs';
 import {weekendPalettes} from './weekend-palettes.mjs';
 // Each comparison is chosen for a specific relationship in this palette.
 // Indices are foreground, background; all colours come from the published five.
-export const paletteEvidence={'autumn-lively':livelyEvidence,'summer-electric':electricEvidence,'spring-cheerful':cheerfulEvidence,
+export const paletteEvidence={'summer-exuberant':exuberantEvidence,'autumn-lively':livelyEvidence,'summer-electric':electricEvidence,'spring-cheerful':cheerfulEvidence,
 'vintage-grounded':weekendPalettes['vintage-grounded'].evidence,
 'summer-intense':weekendPalettes['summer-intense'].evidence,
 'vintage-spirited':weekendPalettes['vintage-spirited'].evidence,

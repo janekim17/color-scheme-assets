@@ -1,5 +1,52 @@
 export const dailyPalettes = [
 {
+  "slug": "summer-exuberant-color-palette",
+  "title": "Summer exuberant color palette",
+  "image": "summer-exuberant-color-palette.png",
+  "imageWidth": 1200,
+  "imageHeight": 1200,
+  "palette": [
+    [
+      "Soft Ivory",
+      "F0E6CB"
+    ],
+    [
+      "Clear Teal",
+      "66B8B4"
+    ],
+    [
+      "Mellow Violet",
+      "836DAB"
+    ],
+    [
+      "Vivid Magenta",
+      "B3409B"
+    ],
+    [
+      "Rich Crimson",
+      "B8163D"
+    ]
+  ],
+  "labels": [
+    "Summer",
+    "Vivid",
+    "Teal",
+    "Purple",
+    "Pink",
+    "Red"
+  ],
+  "photoCredit": {
+    "name": "Nick Fewings",
+    "profileUrl": "https://unsplash.com/@jannerboy62",
+    "source": "Unsplash",
+    "photoUrl": "https://unsplash.com/photos/1zJkgcOS0is"
+  },
+  "datePublished": "2026-12-31",
+  "dateModified": "2026-12-31",
+  "published": true,
+  "sections": []
+},
+{
   "slug": "autumn-lively-color-palette",
   "title": "Autumn lively color palette",
   "image": "autumn-lively-color-palette.png",

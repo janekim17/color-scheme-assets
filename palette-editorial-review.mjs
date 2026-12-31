@@ -1,6 +1,7 @@
+import {exuberantReview} from './exuberant-palette.mjs';
 import {livelyReview} from './lively-palette.mjs';
 // Individually written additions tied to each existing study and its comparison.
-export const paletteEditorialReview={'autumn-lively':livelyReview,
+export const paletteEditorialReview={'summer-exuberant':exuberantReview,'autumn-lively':livelyReview,
 'summer-electric':{heading:'Keep the folded edge separate from the reading area',paragraphs:[
 'The exposed back panel is useful when a guide needs to be recognised while closed or partly stacked. In the amber-title version, that edge is blue, so the first visible sliver can feel cooler than the front headline. In the blue-title version, the amber edge reverses that relationship. Decide which part someone will see first: a cover held open and a row of folded guides do not reveal the same amount of colour.',
 'If you adapt the cover for a real handout, keep essential words inside the dark front rather than letting them cross the fold. The orange block and broken ring can approach the edge because their exact outline does not carry the message. This is a cover study, not a folding template; opening the guide should reveal a reading page with space for its actual information, rather than repeating the dense cover motif behind every paragraph.']},
